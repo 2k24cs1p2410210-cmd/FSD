@@ -1,0 +1,17 @@
+html,body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.card{
+    background-color: red;
+    align-items: center;
+    justify-content: center;
+    margin-left: 40%;
+    margin-top: 10%;
+    padding: 10px;
+    margin-right: 40%;
+    border-radius: 1.5rem;
+
+}
+
